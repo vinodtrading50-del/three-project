@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/slick-theme.css">
+<link rel="stylesheet" href="css/slick.css">
+
+
+
+
+
+<link rel="stylesheet" href="css/style.css">
+<style>
+    .e-mian-box{
+
+        display: flex; 
+        width: 100%;
+           align-items: start;
+        gap: 15px;
+
+    }
+
+.inner-boxes{
+width: 100%;
+display: flex;
+background-color: #f3f7ff;
+padding: 10px 10px;
+align-items: center;
+
+}
+
+.inner-boxes-text{
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: start;
+    width: 50%;
+    padding: 15px 39px;
+}
+
+.image-inner-boxes{
+
+   width: 50%; 
+   
+   
+}
+
+
+.image-inner-boxes img{
+
+    width: 230px;
+    object-fit: contain;
+}
+
+.btn-ecomas{
+
+    padding: 8px 15px;
+    background-color: white;
+    color: black;
+    border: 1px solid rgb(202, 202, 202);
+    position: relative;
+    overflow: hidden;
+}
+
+
+.btn-ecomas::after{
+
+    content: "";
+    width: 0;
+    height: 100%;
+    background-color: black;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: white;
+    transition: .5s;
+
+    
+}
+
+.inner-boxes-text h3{
+font-weight: 400;
+color: #c2864c;
+
+}
+
+.inner-boxes-text h2{
+
+    font-weight:400;
+    color: black;
+}
+
+.btn-txtt{
+
+    position: relative !important;
+    z-index: 9999 !important;
+    color: black;
+    transition: .5s;
+}
+
+.btn-ecomas:hover::after{
+
+    width: 100%;
+}
+
+.btn-ecomas:hover .btn-txtt{
+
+    color: white;
+}
+
+
+.left-boxes-eco{
+
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+/* .left-boxes-eco:nth-child(2){
+
+    gap: 10px;
+} */
+
+/* .left-boxes-eco:nth-child(2){
+
+    width: 100%;
+    flex-direction: row !important;
+}
+
+.left-boxes-eco:nth-child(2) .inner-boxes{
+width: 50%;
+display: flex !important;
+flex-direction: column;
+gap: 5px;
+align-items: start;
+margin-top: 15px;
+padding: 28px 26px;
+    height: 312px;
+
+
+
+} */
+
+
+
+/* .left-boxes-eco:nth-child(2) .inner-boxes img{
+width: 100%;
+height: 200px !important;
+
+}
+
+
+
+.left-boxes-eco:nth-child(2) .inner-boxes-text{
+
+    padding: 10px !important;
+    width: 100% !important;
+    gap: 2px;
+} */
+
+/* .left-boxes-eco:nth-child(2) .inner-boxes:nth-child(2){
+
+    background-color: #f8f1e6 !important;
+    align-items: start !important;
+}
+
+
+.left-boxes-eco:nth-child(2) .inner-boxes:nth-child(2) .inner-boxes-text{
+position: static !important;
+
+} */
+
+/* .left-boxes-eco:nth-child(2) .inner-boxes:nth-child(2) .inner-boxes-text h2{
+
+    color: black;
+}
+
+.left-boxes-eco:nth-child(2) .inner-boxes:nth-child(2) .inner-boxes-text h3{
+
+    color: #c2864c;
+} */
+
+/* .left-boxes-eco:nth-child(2) .inner-boxes:nth-child(2) .image-inner-boxes{
+
+    width: 50% !important;
+}
+
+.left-boxes-eco:nth-child(2) .inner-boxes:nth-child(2) .inner-boxes img{
+width: 100%;
+height: 200px !important;
+
+} */
+
+/* .left-boxes-eco:nth-child(2) .inner-boxes{
+width: 25%;
+
+} */
+
+
+
+/* .inner-boxes:nth-child(2) .image-inner-boxes img{
+
+width: 100% !important;
+
+} */
+
+
+/* .inner-boxes:nth-child(2) .image-inner-boxes{
+
+    width: 100% !important;
+   
+} */
+
+/* .inner-boxes:nth-child(2) .inner-boxes-text{
+    position: absolute;
+    z-index: 999999;
+       top: 385px;
+    left: 16px;
+
+
+} */
+
+/* .inner-boxes:nth-child(2) .inner-boxes-text h2, .inner-boxes:nth-child(2) .inner-boxes-text h3{
+color: white;
+
+
+} */
+/* 
+.inner-boxes:nth-child(2){
+
+    position: relative;
+    width: 50%;
+    display: block !important;
+     background-color: transparent !important;
+     padding: 0;
+     height: 620px;
+     overflow: hidden;
+} */
+
+
+/* .inner-boxes:nth-child(2) .btn-ecomas{
+
+    background-color: transparent;
+}
+
+.inner-boxes:nth-child(2) .btn-ecomas .btn-txtt{
+
+    color: white;
+}
+
+.inner-boxes:nth-child(2) .btn-ecomas::after{
+background-color: #c2864c !important;
+
+} */
+
+/* .inner-boxes:nth-child(2) .blank-box{
+
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.553);
+} */
+
+.full-box{
+
+    width: 100%;
+}
+
+.inner-boxes{
+
+    width: 49%;
+    padding: 0;
+}
+
+.inner-boxes:nth-child(1){
+
+    float: left;
+    margin-bottom: 15px;
+}
+
+.inner-boxes:nth-child(2){
+
+    float: right;
+    margin-left: 10px;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.inner-boxes:nth-child(2)::after{
+
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.564);
+}
+
+.inner-boxes:nth-child(2) .inner-boxes-text{
+
+position: absolute;
+top: 311px;
+    left: 14px;
+z-index: 9999;
+}
+
+.inner-boxes:nth-child(2) .btn-ecomas::after{
+
+    background-color: #c2864c;
+
+}
+
+.inner-boxes:nth-child(2) .btn-ecomas{
+
+background-color: transparent;
+
+}
+
+
+.inner-boxes:nth-child(2) .btn-ecomas .btn-txtt{
+color: white !important;
+
+}
+
+
+.inner-boxes:nth-child(2) .inner-boxes-text h3, .inner-boxes:nth-child(2) .inner-boxes-text h2{
+
+    color: white;
+}
+
+.inner-boxes:nth-child(2) .image-inner-boxes{
+
+    width: 100%;
+    height: 100%;
+}
+
+
+.inner-boxes:nth-child(2) img{
+
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+
+.inner-boxes:nth-child(3){
+
+    flex-direction: column !important;
+    align-items: start;
+    width: 24% !important;
+    padding: 10px;
+    float: left;
+    height: 311px;
+   
+}
+
+.inner-boxes:nth-child(3) .inner-boxes-text{
+
+    width: 100%;
+    gap: 5px;
+}
+
+.inner-boxes:nth-child(3) .image-inner-boxes img{
+
+    height: 160px;
+}
+
+
+
+
+.inner-boxes:nth-child(4){
+
+    flex-direction: column !important;
+    align-items: start;
+    width: 24% !important;
+    padding: 10px;
+    float: right;
+    margin-right: 16px;
+    height: 311px;
+    background-color: #f8f1e6 !important;
+   
+}
+
+
+.inner-boxes:nth-child(4) .inner-boxes-text{
+
+    width: 100%;
+    gap: 5px;
+}
+
+.inner-boxes:nth-child(4) .image-inner-boxes img{
+
+    height: 160px;
+}
+
+.mian-box-boxes{
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 100px;
+    height: 400px;
+}
+
+.mian-box-boxes div{
+width: 70px;
+height: 70px;
+border: 2px solid rgb(255, 0, 93);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+/* .mian-box-boxes div:nth-child(2){
+
+    background-color: aqua;
+} */
+
+/* .mian-box-boxes div:nth-child(9){
+
+    background-color: aqua;
+} */
+
+
+
+/* .mian-box-boxes div:first-child{
+
+   background-color: red;
+} */
+
+
+/* .mian-box-boxes div:last-child{
+
+    background-color: red;
+    color: white;
+} */
+
+
+
+
+
+/* first se start */
+/* .mian-box-boxes div:nth-child(odd){
+
+    background-color: red;
+} */
+
+
+
+
+
+/* second se start */
+.mian-box-boxes div:nth-child(even){
+
+    background-color: red;
+}
+
+
+
+
+</style>
+
+
+
+</head>
+<body>
+<!-- <header class="head-top-both">
+
+<div class="top-header">
+<div class="container">
+
+<div class="header-inner-box">
+    <div class="head-in-left">
+
+<div class="left-inner-content-lan">
+<a href="#"><span>English</span></a>
+
+</div>
+
+<div class="left-inner-content-currency">
+
+<a href="#"><span>USD</span></a>
+</div>
+
+
+<div class="left-inner-content-cont">
+<i class="fa fa-mobile" aria-hidden="true"></i>
+<span>123-456-7890</span>
+
+</div>
+
+    </div>
+    <div class="head-in-right">
+<div class="right-inner-content-com">
+<a href="#"><i class="fa fa-retweet" aria-hidden="true"></i>
+<span>Compare</span>
+</a>
+
+
+</div>
+<div class="right-inner-content-whach">
+<a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i>
+
+<span>Wishlist</span>
+</a>
+
+</div>
+<div class="right-inner-content-login">
+<a href="#"><i class="fa fa-user-o" aria-hidden="true"></i>
+
+<span>Login</span>
+</a>
+
+</div>
+
+
+    </div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+<div class="menu-header">
+<div class="container">
+<div class="menu-header-inner">
+<div class="menu-headerr-left">
+<div class="header-logo">
+<img src="images/logo_dark.png" alt="">
+
+</div>
+
+</div>
+<div class="menu-headerr-right">
+<ul class="header-menu-ul">
+<li>
+    <a href="#">
+        HOME
+        <i class="fa fa-angle-down" aria-hidden="true"></i>
+
+    </a>
+</li>
+<li>
+    <a href="#">
+        SHOP
+        <i class="fa fa-angle-down" aria-hidden="true"></i>
+    </a>
+</li><li>
+    <a href="#">
+        PRODUCTS
+        <i class="fa fa-angle-down" aria-hidden="true"></i>
+    </a>
+</li>
+
+<li>
+    <a href="#">
+        Pages
+        <i class="fa fa-angle-down" aria-hidden="true"></i>
+    </a>
+</li>
+
+
+<li>
+    <a href="#">
+         BLOG
+        <i class="fa fa-angle-down" aria-hidden="true"></i>
+
+    </a>
+</li>
+
+
+<li>
+    <a href="#">
+        CONTACT US
+        <i class="fa fa-angle-down" aria-hidden="true"></i>
+
+    </a>
+</li>
+
+
+<li>
+    
+    <a href="#">
+<i class="fa fa-search" aria-hidden="true"></i>
+<i class="fa fa-cart-arrow-down" aria-hidden="true"></i>
+
+
+
+    </a>
+</li>
+
+</ul>
+</div>
+
+<div class="btn-bar">
+    <i class="bi bi-list"></i>
+</div>
+<div class="btn-close">
+    <i class="bi bi-x"></i>
+</div>
+
+
+
+
+</div>
+
+</div>
+
+</div>
+
+
+
+</header>
+ -->
+
+<!-- <div class="banner-mian">
+<div class="baneer-view">
+    <img src="images/1.jpg" alt="">
+    <div class="details-box">
+<h5>50% off in all products</h5>
+<h2>Man Fashion</h2>
+<a href="#" class="themebtn btn-move"><span>SHOP NOW</span></a>
+
+    </div>
+</div>
+<div class="baneer-view">
+    <img src="images/2.jpg" alt="">
+     <div class="details-box">
+<h5>40% off in all products</h5>
+<h2>Women Fashion</h2>
+<a href="#" class="themebtn"><span>SHOP NOW</span></a>
+
+
+    </div>
+</div>
+<div class="baneer-view">
+    <img src="images/3.jpg" alt="">
+     <div class="details-box">
+<h5>Taking your Viewing Experience to Next Level</h5>
+<h2>Summer Sale</h2>
+<a href="#" class="themebtn"><span>SHOP NOW</span></a>
+
+    </div>
+</div>
+
+</div>
+
+
+<div class="fashon-pic-box">
+<div class="container">
+<div class="fashion-both-box">
+<div class="fashion-left">
+<div class="fashion-picture">
+<img src="https://oility.jamstacktemplates.dev/assets/images/banner/shop_banner_img1.jpg" alt="">
+
+</div>
+<div class="fashion-text fashion-text1">
+<h5>Super Sale</h5>
+<h3>New Collection</h3>
+<a href="#"><span>Shop Now</span></a>
+</div>
+
+</div>
+<div class="fashion-right">
+
+<div class="fashion-picture">
+<img src="https://oility.jamstacktemplates.dev/assets/images/banner/shop_banner_img2.jpg" alt="">
+
+<div class="fashion-text fashion-text2">
+<h5>Super Sale</h5>
+<h3>New Collection</h3>
+<a href="#"><span>Shop Now</span></a>
+</div>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="view-product">
+    <h3>Exclusive Products</h3>
+</div>
+
+<div class="feature">
+<ul class="feature-ul">
+<li><a href="#" class="color2">New Arrival</a></li>
+<li><a href="#">Best Sellers</a></li>
+<li><a href="#">Featured</a></li>
+<li><a href="#">Special Offer</a></li>
+
+</ul>
+
+</div>
+
+
+<div class="view-group-product">
+<div class="container">
+<div class="view-group-produc-inner">
+<div class="view-one-product">
+
+
+<div class="material-box">
+<div class="material-pic">
+
+    <a href="#">
+        
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/1.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/2.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/3.jpg" alt="">
+    </a>
+</div>
+<div class="material-blank">
+<div class="material-tool">
+<a href="#"><i class="bi bi-wrench"></i></a>
+<a href="#"><i class="fa fa-share" aria-hidden="true"></i></a>
+<a href="#"><i class="bi bi-zoom-in"></i></a>
+<a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i></a>
+</div>
+</div>
+
+
+<div class="material-info">
+<h2>NEW</h2>
+<span class="bg-color3">HOT</span>
+<span class="bg-color4">SALE</span>
+
+</div>
+
+</div>
+
+<div class="downs-details">
+<h5>Lorem ipsum fashion one</h5>
+<h4><span class="color3">$15.30</span> <del class="color5">$17.00</del> <span class="color4 percent">10% Off</span></h4>
+<p><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="fonts fontw">(5)</span></p>
+
+
+</div>
+
+
+
+</div>
+
+
+<div class="view-one-product">
+
+
+<div class="material-box">
+<div class="material-pic false">
+
+    <a href="#">
+        
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/1.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/2.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/3.jpg" alt="">
+    </a>
+</div>
+<div class="material-blank">
+<div class="material-tool">
+<a href="#"><i class="bi bi-wrench"></i></a>
+<a href="#"><i class="fa fa-share" aria-hidden="true"></i></a>
+<a href="#"><i class="bi bi-zoom-in"></i></a>
+<a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i></a>
+</div>
+</div>
+
+
+<div class="material-info">
+<h2>NEW</h2>
+<span class="bg-color3">HOT</span>
+<span class="bg-color4">SALE</span>
+
+</div>
+
+</div>
+
+<div class="downs-details block">
+<h5>Lorem ipsum fashion one</h5>
+<h4><span class="color3">$15.30</span> <del class="color5">$17.00</del> <span class="color4 percent">10% Off</span></h4>
+<p><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="fonts fontw">(6)</span></p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="view-one-product">
+
+
+<div class="material-box">
+<div class="material-pic false">
+
+    <a href="#">
+        
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/1.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/2.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/3.jpg" alt="">
+    </a>
+</div>
+<div class="material-blank">
+<div class="material-tool">
+<a href="#"><i class="bi bi-wrench"></i></a>
+<a href="#"><i class="fa fa-share" aria-hidden="true"></i></a>
+<a href="#"><i class="bi bi-zoom-in"></i></a>
+<a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i></a>
+</div>
+</div>
+
+
+<div class="material-info">
+<h2>NEW</h2>
+<span class="bg-color3">HOT</span>
+<span class="bg-color4">SALE</span>
+
+</div>
+
+</div>
+
+<div class="downs-details block">
+<h5>Lorem ipsum fashion one</h5>
+<h4><span class="color3">$15.30</span> <del class="color5">$17.00</del> <span class="color4 percent">10% Off</span></h4>
+<p><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="fonts fontw">(7)</span></p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="view-one-product false-arrow">
+
+
+<div class="material-box">
+<div class="material-pic false">
+
+    <a href="#">
+        
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/1.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/2.jpg" alt="">
+    </a>
+
+    <a href="#">
+
+        <img src="https://oility.jamstacktemplates.dev/assets/images/product/fashion/3.jpg" alt="">
+    </a>
+</div>
+<div class="material-blank">
+<div class="material-tool">
+<a href="#"><i class="bi bi-wrench"></i></a>
+<a href="#"><i class="fa fa-share" aria-hidden="true"></i></a>
+<a href="#"><i class="bi bi-zoom-in"></i></a>
+<a href="#"><i class="fa fa-heart-o" aria-hidden="true"></i></a>
+</div>
+</div>
+
+
+<div class="material-info">
+<h2>NEW</h2>
+<span class="bg-color3">HOT</span>
+<span class="bg-color4">SALE</span>
+
+</div>
+
+</div>
+
+<div class="downs-details block">
+<h5>Lorem ipsum fashion one</h5>
+<h4><span class="color3">$15.30</span> <del class="color5">$17.00</del> <span class="color4 percent">10% Off</span></h4>
+<p><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="fonts fontw">(9)</span></p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+</div>
+    
+</div>
+
+<div class="girls-group-mian">
+<div class="container">
+<div class="girls-group">
+<div class="girls-pic">
+    <img src="https://oility.jamstacktemplates.dev/assets/images/banner/trending_img.png" alt="">
+ </div>
+
+ <div class="collection-txt">
+<div class="collection-inner-txt">
+    <h5 class="color3">New season trends!</h5>
+<h2>Best Summer Collection</h2>
+<h3>Sale Get up to 50% Off</h3>
+<a href="#" class="themebtn"><span>SHOP NOW</span></a>
+</div>
+
+ </div>
+
+</div>
+    </div>
+    </div> -->
+
+
+
+<!-- <div class="container">
+
+
+<div class="e-mian-box">
+
+    <div class="left-boxes-eco">
+<div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>UP TO 20% OFF</h3>
+
+<h2>Accent Leisure
+Chairs</h2>
+
+
+<a href="#" class="btn-ecomas"><span class="btn-txtt">Shop Now <i class="bi bi-arrow-right-short"></i>
+</span> </a>
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="https://ex-coders.com/html/ecomas/assets/img/offer/01.png" alt="">
+
+</div>
+
+</div>
+
+<div class="left-boxes-eco">
+
+    <div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>Trending</h3>
+
+<h2>Exotic Chairs</h2>
+
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="https://ex-coders.com/html/ecomas/assets/img/offer/02.png" alt="">
+
+</div>
+
+</div>
+
+
+<div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>New Collection</h3>
+
+<h2>Luxury Sofa</h2>
+
+
+</span> </a>
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="https://ex-coders.com/html/ecomas/assets/img/offer/03.png" alt="">
+
+</div>
+
+</div>
+</div>
+
+
+
+
+</div>
+
+
+
+<div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>Collection</h3>
+
+<h2>Interior Decor
+Furniture</h2>
+
+
+<a href="#" class="btn-ecomas"><span class="btn-txtt">Shop Now <i class="bi bi-arrow-right-short"></i>
+</span> </a>
+
+
+</div>
+
+<div class="blank-box"></div>
+
+
+<div class="image-inner-boxes">
+
+<img src="images/04.jpg" alt="">
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div> -->
+
+
+
+
+<div class="container">
+
+<div class="full-box">
+
+    <div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>UP TO 20% OFF</h3>
+
+<h2>Accent Leisure
+Chairs</h2>
+
+
+<a href="#" class="btn-ecomas"><span class="btn-txtt">Shop Now <i class="bi bi-arrow-right-short"></i>
+</span> </a>
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="https://ex-coders.com/html/ecomas/assets/img/offer/01.png" alt="">
+
+</div>
+
+</div>
+
+
+
+
+
+
+    <div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>UP TO 20% OFF</h3>
+
+<h2>Accent Leisure
+Chairs</h2>
+
+
+<a href="#" class="btn-ecomas"><span class="btn-txtt">Shop Now <i class="bi bi-arrow-right-short"></i>
+</span> </a>
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="images/04.jpg" alt="">
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+    <div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>Trending</h3>
+
+<h2>Exotic Chairs</h2>
+
+
+</span> </a>
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="https://ex-coders.com/html/ecomas/assets/img/offer/02.png" alt="">
+
+</div>
+
+</div>
+
+
+
+
+
+
+    <div class="inner-boxes">
+<div class="inner-boxes-text">
+<h3>New Collection</h3>
+
+<h2>Luxury Sofa</h2>
+
+
+</span> </a>
+
+
+</div>
+
+
+<div class="image-inner-boxes">
+
+<img src="https://ex-coders.com/html/ecomas/assets/img/offer/03.png" alt="">
+
+</div>
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+
+
+<div class="container">
+<div class="mian-box-boxes">
+
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+<div>10</div>
+<div>11</div>
+
+
+</div>
+
+</div>
+
+
+
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/slick.js"></script>
+<script src="js/slick.min.js"></script>
+
+<script>
+
+$(document).ready(function(){
+  $('.banner-mian').slick({
+  infinite: true,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+   speed: 300,
+    autoplay: true,
+  autoplaySpeed: 4000,
+    fade: true,
+    
+  
+
+  });
+});
+
+
+$(document).ready(function(){
+  $('.material-pic').slick({
+  infinite: true,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  dots:true,
+  arrow:false,
+   
+    fade: true,
+    
+  
+
+  });
+});
+
+</script>
+
+<script>
+    $(".btn-bar").click(function(){
+  $(".menu-headerr-right").addClass("showmenu");
+  $(".btn-bar").addClass("close_btn");
+  $(".btn-close").addClass("closeshow");
+});
+
+
+
+  $(".btn-close").click(function(){
+  $(".btn-bar").removeClass("close_btn");
+  $(".btn-close").removeClass("closeshow");
+  $(".menu-headerr-right").removeClass("showmenu");
+
+});
+
+</script>
+    
+</body>
+</html>
